@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jaivastra — timeless style, modern you. Shop ethnic and western fashion.">
+  <title>Jaivastra | Timeless Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- announcement Section -->
+  <div class="announcement">
+    <span>♧ &nbsp; Free shipping for orders over $200</span>
+    <div class="announcement-links">
+      <a href="#account">Login / Register</a><span class="divider"></span>
+      <a href="#wishlist">♡ &nbsp; Wishlist</a>
+      <button class="top-cart" aria-label="Open cart" data-open-cart>🛒 <span class="cart-count">0</span></button>
+    </div>
+  </div>
+
+<!-- Header Section -->
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Jaivastra home">
+      <span class="brand-mark" aria-hidden="true">❀</span>
+      <span>JAIVASTRA</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="Product.html">Products</a>
+      <a href="Art.html">Art</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <form class="search-form" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+        <button aria-label="Search">⌕</button>
+      </form>
+      <a class="icon-link" href="#wishlist" aria-label="Wishlist">♡</a>
+      <button class="icon-link cart-button" data-open-cart aria-label="Open cart">🛒 <span
+          class="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <!-- <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <div class="hero-lotus" aria-hidden="true">❀</div>
+        <p class="hero-brand">JAIVASTRA</p>
+        <p class="tagline">Timeless Style <span>•</span> Modern You</p>
+        <p class="hero-description">Premium ethnic &amp; western wear for every occasion.</p>
+        <a href="#featured" class="button button-primary">Shop Now <span>→</span></a>
+      </div>
+      <div class="hero-note">THE NEW SEASON COLLECTION</div>
+    </section> -->
+
+
+    <!-- benefits -->
+    <!-- <section class="benefits" aria-label="Shopping benefits">
+      <article class="benefit"><span class="benefit-icon">♧</span>
+        <div>
+          <h3>Free Shipping</h3>
+          <p>On orders over $200</p>
+        </div>
+      </article>
+      <article class="benefit"><span class="benefit-icon">♢</span>
+        <div>
+          <h3>Secure Payment</h3>
+          <p>100% secure payment</p>
+        </div>
+      </article>
+      <article class="benefit"><span class="benefit-icon">↶</span>
+        <div>
+          <h3>Easy Return</h3>
+          <p>7 days easy return</p>
+        </div>
+      </article>
+      <article class="benefit"><span class="benefit-icon">♧</span>
+        <div>
+          <h3>24/7 Support</h3>
+          <p>We're here to help</p>
+        </div>
+      </article>
+    </section> -->
+
+
+
+    <!-- Product Section -->
+    <section class="featured section-wrap" id="featured">
+      <div class="section-heading">
+        <span class="heading-line"></span>
+        <div>
+          <h1>Featured Collection</h1>
+          <p>Discover our most loved styles</p>
+        </div>
+        <span class="heading-line"></span>
+      </div>
+      <div class="product-toolbar">
+        <p><span id="productCount">4</span> beautiful finds</p>
+        <label>Sort by
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-name="Velvet Shawl" data-category="Women" data-price="89.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Green.jpeg"
+              alt="Pink ethnic outfit" loading="lazy">
+            <span class="product-badge">Bestseller</span>
+            <button class="wishlist-button" aria-label="Add Velvet Shawl to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Women</p>
+            <h2>Velvet Shawl</h2>
+            <div class="product-bottom">
+              <p class="price">₹2499</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Classic Kurta Set" data-category="Men" data-price="59.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/meharun.jpeg"
+              alt="Men's traditional outfit" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Classic Kurta Set to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Men</p>
+            <h2>Classic Kurta Set</h2>
+            <div class="product-bottom">
+              <p class="price">$59.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Silk Blend Saree" data-category="Sarees" data-price="79.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Rama.jpeg"
+              alt="Traditional saree" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Silk Blend Saree to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Sarees</p>
+            <h2>Silk Blend Saree</h2>
+            <div class="product-bottom">
+              <p class="price">$79.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Casual White Sneakers" data-category="Footwear" data-price="49.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/background_img.jpeg"             alt="Casual sneakers" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Casual White Sneakers to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Footwear</p>
+            <h2>Casual White Sneakers</h2>
+            <div class="product-bottom">
+              <p class="price">$49.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Velvet Shawl" data-category="Women" data-price="89.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Green.jpeg"
+              alt="Pink ethnic outfit" loading="lazy">
+            <span class="product-badge">Bestseller</span>
+            <button class="wishlist-button" aria-label="Add Velvet Shawl to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Women</p>
+            <h2>Velvet Shawl</h2>
+            <div class="product-bottom">
+              <p class="price">$89.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Classic Kurta Set" data-category="Men" data-price="59.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/meharun.jpeg"
+              alt="Men's traditional outfit" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Classic Kurta Set to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Men</p>
+            <h2>Classic Kurta Set</h2>
+            <div class="product-bottom">
+              <p class="price">$59.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Silk Blend Saree" data-category="Sarees" data-price="79.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Rama.jpeg"
+              alt="Traditional saree" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Silk Blend Saree to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Sarees</p>
+            <h2>Silk Blend Saree</h2>
+            <div class="product-bottom">
+              <p class="price">$79.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Casual White Sneakers" data-category="Footwear" data-price="49.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/background_img.jpeg"             alt="Casual sneakers" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Casual White Sneakers to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Footwear</p>
+            <h2>Casual White Sneakers</h2>
+            <div class="product-bottom">
+              <p class="price">$49.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Velvet Shawl" data-category="Women" data-price="89.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Green.jpeg"
+              alt="Pink ethnic outfit" loading="lazy">
+            <span class="product-badge">Bestseller</span>
+            <button class="wishlist-button" aria-label="Add Velvet Shawl to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Women</p>
+            <h2>Velvet Shawl</h2>
+            <div class="product-bottom">
+              <p class="price">$89.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Classic Kurta Set" data-category="Men" data-price="59.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/meharun.jpeg"
+              alt="Men's traditional outfit" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Classic Kurta Set to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Men</p>
+            <h2>Classic Kurta Set</h2>
+            <div class="product-bottom">
+              <p class="price">$59.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Silk Blend Saree" data-category="Sarees" data-price="79.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Rama.jpeg"
+              alt="Traditional saree" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Silk Blend Saree to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Sarees</p>
+            <h2>Silk Blend Saree</h2>
+            <div class="product-bottom">
+              <p class="price">$79.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Casual White Sneakers" data-category="Footwear" data-price="49.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/background_img.jpeg"             alt="Casual sneakers" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Casual White Sneakers to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Footwear</p>
+            <h2>Casual White Sneakers</h2>
+            <div class="product-bottom">
+              <p class="price">$49.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Velvet Shawl" data-category="Women" data-price="89.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Green.jpeg"
+              alt="Pink ethnic outfit" loading="lazy">
+            <span class="product-badge">Bestseller</span>
+            <button class="wishlist-button" aria-label="Add Velvet Shawl to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Women</p>
+            <h2>Velvet Shawl</h2>
+            <div class="product-bottom">
+              <p class="price">$89.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Classic Kurta Set" data-category="Men" data-price="59.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/meharun.jpeg"
+              alt="Men's traditional outfit" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Classic Kurta Set to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Men</p>
+            <h2>Classic Kurta Set</h2>
+            <div class="product-bottom">
+              <p class="price">$59.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Silk Blend Saree" data-category="Sarees" data-price="79.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/Rama.jpeg"
+              alt="Traditional saree" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Silk Blend Saree to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Sarees</p>
+            <h2>Silk Blend Saree</h2>
+            <div class="product-bottom">
+              <p class="price">$79.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-name="Casual White Sneakers" data-category="Footwear" data-price="49.99">
+          <div class="product-image">
+            <img src="/Jaivastra.Org/Images/background_img.jpeg"             alt="Casual sneakers" loading="lazy">
+            <button class="wishlist-button" aria-label="Add Casual White Sneakers to wishlist"
+              aria-pressed="false">♡</button>
+          </div>
+          <div class="product-info">
+            <p class="category">Footwear</p>
+            <h2>Casual White Sneakers</h2>
+            <div class="product-bottom">
+              <p class="price">$49.99</p><button class="button button-small add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No products match your search. Try another keyword.</p>
+    </section> 
+
+
+    <!-- OUR PHILOSOPHY -->
+    <!-- <section class="about-strip" id="about">
+      <p class="eyebrow">OUR PHILOSOPHY</p>
+      <h2>Style that feels like <em>you.</em></h2>
+      <p>Thoughtfully chosen pieces for everyday moments and unforgettable occasions.</p>
+      <a href="#featured" class="text-link">Explore the collection →</a>
+    </section>
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <a class="footer-brand" href="#home">JAIVASTRA</a>
+    <p>Timeless Style • Modern You</p>
+    <div><a href="#contact">Contact</a><a href="#about">Our Story</a><a href="#featured">Shop</a></div>
+    <small>© <span id="year"></span> Jaivastra. Demo storefront for learning purposes.</small>
+  </footer>
+
+
+
+  <!-- Cart Section -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-heading">
+      <div>
+        <h2>Shopping Cart (<span id="drawerCount">0</span>)</h2>
+      </div><button id="closeCart" class="close-cart" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is waiting for something lovely.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div><button
+        id="checkoutButton" class="button button-primary checkout-button">Continue to Checkout</button>
+      <p class="checkout-note">Taxes and shipping calculated at checkout.</p>
+    </div>
+  </aside>
+    
+
+  <script src="script.js"></script>
+</body>
+
+</html>

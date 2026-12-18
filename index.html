@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jaivastra — timeless style, modern you. Shop ethnic and western fashion.">
+  <title>Jaivastra | Timeless Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    <span>♧ &nbsp; Free shipping for orders over ₹5000</span>
+    <div class="announcement-links">
+      <a href="#account">Login / Register</a><span class="divider"></span>
+      <a href="#wishlist">♡ &nbsp; Wishlist</a>
+      <button class="top-cart" aria-label="Open cart" data-open-cart>🛒 <span class="cart-count">0</span></button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Jaivastra home">
+      <img src="/Jaivastra.Org/Images/Logo.jpeg" alt="">
+      <span class="brand-mark" aria-hidden="true">❀JAIVASTRA</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="Product.html">Products</a>
+      <a href="Art.html">Art</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <form class="search-form" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+      <a class="icon-link" href="#wishlist" aria-label="Wishlist">♡</a>
+      <button class="icon-link cart-button" data-open-cart aria-label="Open cart">🛒 <span class="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-slider">
+        <div class="hero-slide active" style="background-image: url('/Jaivastra.Org/Images/Rama.jpeg');"></div>
+        <div class="hero-slide" style="background-image: url('/Jaivastra.Org/Images/meharun.jpeg');"></div>
+        <div class="hero-slide" style="background-image: url('/Jaivastra.Org/Images/Green.jpeg');"></div>
+        <div class="hero-slide" style="background-image: url('/Jaivastra.Org/Images/Art/no_1.jpeg');"></div>
+      </div>
+
+      <div class="hero-shade"></div>
+
+      <div class="hero-copy">
+        <div class="hero-lotus" aria-hidden="true">❀</div>
+        <p class="hero-brand">JAIVASTRA</p>
+        <p class="tagline">Timeless Style <span>•</span> Modern You</p>
+        <p class="hero-description">Premium ethnic &amp; western wear for every occasion.</p>
+        <a href="#featured" class="button button-primary">Shop Now <span>→</span></a>
+      </div>
+
+      <div class="hero-note">THE NEW SEASON COLLECTION</div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits" aria-label="Shopping benefits">
+      <article class="benefit">
+        <span class="benefit-icon">♧</span>
+        <div><h3>Free Shipping</h3><p>On orders over $200</p></div>
+      </article>
+      <article class="benefit">
+        <span class="benefit-icon">♢</span>
+        <div><h3>Secure Payment</h3><p>100% secure payment</p></div>
+      </article>
+      <article class="benefit">
+        <span class="benefit-icon">↶</span>
+        <div><h3>Easy Return</h3><p>7 days easy return</p></div>
+      </article>
+      <article class="benefit">
+        <span class="benefit-icon">♧</span>
+        <div><h3>24/7 Support</h3><p>We're here to help</p></div>
+      </article>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="about-strip" id="about">
+      <p class="eyebrow">OUR PHILOSOPHY</p>
+      <h2>Style that feels like <em>you.</em></h2>
+      <p>Thoughtfully chosen pieces for everyday moments and unforgettable occasions.</p>
+      <a href="#featured" class="text-link">Explore the collection →</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <a class="footer-brand" href="#home">JAIVASTRA</a>
+    <p>Timeless Style • Modern You</p>
+    <div><a href="#contact">Contact</a><a href="#about">Our Story</a><a href="#featured">Shop</a></div>
+    <small>© <span id="year"></span> Jaivastra. Demo storefront for learning purposes.</small>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="cart-close" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <p>Subtotal: <strong id="cartTotal">$0.00</strong></p>
+      <button class="button button-primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
